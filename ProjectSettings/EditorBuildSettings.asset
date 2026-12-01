@@ -6,8 +6,8 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/RollABallTutorial.unity
-    guid: 9d1cb36bf3d1cc546a3ff2fdfd87504b
+    path: Assets/Scenes/RollABall.unity
+    guid: 3debd25b2b43ba0498cf7f487dbd16b2
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0
